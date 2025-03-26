@@ -1,4 +1,4 @@
 Welcome to the goodX_assessment wiki!
 # Pages
-[Dev Containers](https://github.com/FranklinMonro/goodX_assessment/wiki/Dev-Containers)
-[Build Project](https://github.com/FranklinMonro/goodX_assessment/wiki/Build-Project)
+* [Dev Containers](https://github.com/FranklinMonro/goodX_assessment/wiki/Dev-Containers)
+* [Build Project](https://github.com/FranklinMonro/goodX_assessment/wiki/Build-Project)
