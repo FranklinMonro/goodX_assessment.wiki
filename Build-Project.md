@@ -15,7 +15,7 @@ npm install;
 
 ## Install API
 ```bash
-cd WEB;
+cd API;
 npm install;
 ```
 ![image](https://github.com/user-attachments/assets/809fe75f-523d-4681-b97d-abfe9e98454c)
