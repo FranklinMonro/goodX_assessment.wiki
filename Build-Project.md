@@ -13,7 +13,7 @@ npm install;
 ![image](https://github.com/user-attachments/assets/329b5f14-a5c3-489f-8405-fca13df0148e)
 ![image](https://github.com/user-attachments/assets/760445e8-a556-4ef3-90a2-ca6f81b2f28b)
 
-## Install WEB
+## Install API
 ```bash
 cd WEB;
 npm install;
