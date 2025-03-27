@@ -3,3 +3,4 @@
 * [Node JS](https://nodejs.org/)
 * [Express JS](https://expressjs.com/)
 * [Sequilize ORM](https://sequelize.org/)
+* [Sequilize Auto](https://www.npmjs.com/package/sequelize-auto)
