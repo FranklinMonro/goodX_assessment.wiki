@@ -2,3 +2,4 @@
 * [DevContainers Templates](https://github.com/devcontainers/templates)
 * [Node JS](https://nodejs.org/)
 * [Express JS](https://expressjs.com/)
+* [Sequilize ORM](https://sequelize.org/)
