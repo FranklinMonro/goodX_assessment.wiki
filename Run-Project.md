@@ -11,3 +11,5 @@ npm run dev;
 cd WEB/;
 npm run dev;
 ```
+![image](https://github.com/user-attachments/assets/d9dc19af-165f-439a-9e39-fcbcfe462c85)
+![image](https://github.com/user-attachments/assets/036b373f-4951-4089-9ea3-7d9545d7d846)
