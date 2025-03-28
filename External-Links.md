@@ -4,3 +4,4 @@
 * [Express JS](https://expressjs.com/)
 * [Sequilize ORM](https://sequelize.org/)
 * [Sequilize Auto](https://www.npmjs.com/package/sequelize-auto)
+* [DevExtreme](https://js.devexpress.com/Angular/Demos/WidgetsGallery/)
